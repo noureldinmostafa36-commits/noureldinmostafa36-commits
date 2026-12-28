@@ -1,6 +1,6 @@
 # Noureldin Mostafa
 
-Student in Cairo, building systems software and digital hardware: C++ data structures and algorithms, computer architecture, and AI hardware in VHDL.
+Student at Innovation University in Egypt, Faculty of Computers and Information Technology, building systems software and digital hardware: C++ data structures and algorithms, computer architecture, and AI hardware in VHDL.
 
 ## Focus
 

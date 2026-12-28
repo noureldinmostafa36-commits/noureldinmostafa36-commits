@@ -21,4 +21,4 @@ Student at Innovation University in Egypt, Faculty of Computers and Information 
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/nour-el-din-mustafa-85ba90379) · [Code.NS](https://www.instagram.com/codens4)
+[LinkedIn](https://www.linkedin.com/in/nour-el-din-mustafa7) · [Code.NS](https://www.instagram.com/codens4)
